@@ -1,0 +1,6 @@
+{
+  "name": "ToolNest",
+  "description": "Every tool you need, 100% free. Edit, convert, calculate, and create with 100+ browser-based utilities. Your files never leave your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
